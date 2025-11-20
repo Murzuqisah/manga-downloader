@@ -1,6 +1,6 @@
 module github.com/elboletaire/manga-downloader
 
-go 1.19
+go 1.23.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.8.0
@@ -10,7 +10,7 @@ require (
 	github.com/spf13/cobra v1.6.1
 	github.com/spf13/pflag v1.0.5
 	github.com/tcnksm/go-latest v0.0.0-20170313132115-e3007ae9052e
-	golang.org/x/net v0.4.0
+	golang.org/x/net v0.38.0
 )
 
 require (
@@ -22,5 +22,5 @@ require (
 	github.com/inconshreveable/mousetrap v1.0.1 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.17 // indirect
-	golang.org/x/sys v0.3.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
 )
